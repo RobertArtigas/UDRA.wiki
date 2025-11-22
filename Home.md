@@ -33,7 +33,7 @@ and have to use an older version of **U**ltimate **D**ebug (**UD**).
 
 ##
 
-The Hammer <br/>
+[The Hammer](https://www.youtube.com/watch?v=kY1oGgiVtyI) <br/>
 Colm R. McGuinness <br/>
 WarHammer40K <br/>
  <br/>
