@@ -11,6 +11,7 @@ with additional features that were needed by the client.
 
 There was feedback to the changes _Class_ only change made, 
 and the missing _Global_ was added back so **U**ltimate **D**ebug (**UD**).
+
 So **U**ltimate **D**ebug (**UD**) could now be used again by the client that was being worked on. 
 However, I had made several changes and was in the middle of a number of clients 
 and could not go back to upgrade **U**ltimate **D**ebug (**UD**) that could work with both the Class and Global.
