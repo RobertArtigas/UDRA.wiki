@@ -1,4 +1,4 @@
-Welcome to the UDRA wiki!
+Welcome to the **UDRA** wiki!
 
 **U**ltimate **D**ebug **R**oberto **A**rtigas (**UDRA**) is a version of 
 the **U**ltimate **D**ebug (**UD**) templates created after the original were modified by Roberto Artigas
@@ -12,7 +12,8 @@ with additional features that were needed by the client.
 There was feedback to the changes Class only change made, 
 and the missing Global Class were added back so **U**ltimate **D**ebug (**UD**)
 could now be used again by the client that was being worked on. However, I had made several changes and was in the middle of a number
-of clients and could not go back to upgrade **U**ltimate **D**ebug (**UD**) that could work with both.
+of clients and could not go back to upgrade **U**ltimate **D**ebug (**UD**) that could work with both the Class and Global.
+
 So I continued to use **U**ltimate **D**ebug **R**oberto **A**rtigas (**UDRA**) for those specific clients and 
 applications that have been created with those specific unique features for those templates.
 
