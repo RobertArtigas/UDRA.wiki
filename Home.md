@@ -33,6 +33,21 @@ and have to use an older version of **U**ltimate **D**ebug (**UD**).
 
 ##
 
+Oh, there is no expense of the mind <br/>
+That the will cannot traverse <br/>
+For physically the distance laid <br/>
+Across the universe <br/>
+There's blessings many in the stars <br/>
+Save one lamented curse <br/>
+That 16th Rigel your glory me <br/>
+Must travel in reverse. <br/>
+ <br/>
+_**Rigel** - Farscape [S1E17]_ <br/>
+ <br/>
+
+
+##
+
 [The Hammer](https://www.youtube.com/watch?v=kY1oGgiVtyI) <br/>
 Colm R. McGuinness <br/>
 WarHammer40K <br/>
