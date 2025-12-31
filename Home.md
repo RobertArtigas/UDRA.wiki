@@ -39,9 +39,9 @@ For physically the distance laid <br/>
 Across the universe <br/>
 There's blessings many in the stars <br/>
 Save one lamented curse <br/>
-That 16th Rigel, your glory me <br/>
+That 16th Rygel, your glory me <br/>
 Must travel in reverse. <br/>
-_**Rigel** - Farscape [S1E17]_ <br/>
+_**Rygel** - Farscape [S1E17]_ <br/>
  <br/>
 
 
