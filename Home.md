@@ -24,6 +24,12 @@ In the meantime, **U**ltimate **D**ebug **R**oberto **A**rtigas (**UDRA**) is be
 replacement for folks that need the additional features
 and have to use an older version of **U**ltimate **D**ebug (**UD**).
 
+
+* Global Debug template
+* Procedure/Routine Nesting Level
+* Dump Structure Methods
+*
+
 ##
 
 [Code](https://github.com/RobertArtigas/UDRA) 
