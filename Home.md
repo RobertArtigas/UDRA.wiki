@@ -25,9 +25,9 @@ replacement for folks that need the additional features
 and have to use an older version of **U**ltimate **D**ebug (**UD**).
 
 
-* Global Debug template
-* Procedure/Routine Nesting Level
-* Dump Structure Methods
+* [Global Debug template]()
+* [Procedure/Routine Nesting Level]()
+* [Dump Structure Methods]()
 *
 
 ##
