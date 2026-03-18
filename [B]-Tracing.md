@@ -1,6 +1,9 @@
 
 # UDRA [BA] Color Filters
 
+DebugView++ can have filters based on the text that comes through. You can color each line based on a keyword
+on that line, and you can use the RegexGroups to color matching patterns inside a line.
+
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_00.png)
 ##
