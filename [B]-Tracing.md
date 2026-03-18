@@ -10,6 +10,11 @@ on that line, and you can use the RegexGroups to color matching patterns inside 
 
 # UDRA [BB] Color Trace
 
+Below are the entry/exit methods for procedures. 
+You will also find the entrydo/exitdo for routines.
+
+This particular style of building debug is for hand coders. 
+
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_01.png)
 ##
