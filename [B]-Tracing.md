@@ -31,11 +31,19 @@ Please note there are compile-time flags that turn on or off the specific enterD
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_02.png)
 ##
 
-This specific screen capture shows what happens when the application starts executing and you are using DebugView++ 
-
+This specific screen capture shows what happens when the application starts executing and you are using the UDRA templates with DebugView++.
+You should be able to see how the color filters help to track what is going on when your application is executing.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_03.png)
 ##
+There is a lot to understand here, so we will take this a piece at a time.
+
+**[T01][L002] - - :ENTER <text here>** <br/>
+
+[T01] is the thread number. <br/>
+[L002] is the global-level nested number. Not at the thread level, at the global level. You call an enter, the count increases by one. You call an exits the count decreases by one. It is an overal count that 
+
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_04.png)
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_05.png)
