@@ -17,12 +17,16 @@ This particular style of building debug is for hand coders.
 
 ##
 
-This is one of the better ways to hand-code the entry and exit for a template-generated procedure. You wrap it around the RUN method and however the procedure exits the exit gets trapped and reported to DebugView++
+This is one of the better ways to hand-code the enter and exits methods for a template-generated procedure. You wrap it around the RUN method, and however the procedure exits, the exit gets trapped and reported to DebugView++. The entry and exits methods produce the DebugView++ output with the correct string literals that can be color-coded.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_01.png)
 ##
+
+Inside the template-generated or hand-coded procedure, you have a routine. That is where you use the enterDo and exitsDo methods. The entryDo and exitsDo methods produce the DebugView++ output with the correct string literals that can be color-coded.
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_02.png)
 ##
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_03.png)
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_04.png)
