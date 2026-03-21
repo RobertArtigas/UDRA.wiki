@@ -36,6 +36,8 @@ You should be able to see how the color filters help to track what is going on w
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_03.png)
 ##
+This captured image shows the beginning startup sequence of the program execution.
+
 There is a lot to understand here, so we will take this a piece at a time.
 
 **[T01][L002] - - :ENTER <text here>** <br/>
