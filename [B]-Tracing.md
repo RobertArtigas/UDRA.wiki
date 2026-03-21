@@ -55,7 +55,9 @@ The rest of this captured image shows the starting sequence of the program execu
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_04.png)
 ##
 
-This captured image shows the ending termination of the program execution. This shows the symmetry of what comes up must come down. The global count at termination must match the global count at initiation. Too much or too little means you have something mismatched, and an investigation is necessary.
+This captured image shows the ending termination of the program execution. This shows the symmetry of what comes up must come down. 
+
+The global count at termination must match the global count at initiation. Too much or too little means you have something mismatched, and an investigation is necessary.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_05.png)
 ##
