@@ -36,3 +36,8 @@ This particular style of building debug is for hand coders.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Never automate something that can be eliminated, and never delegate something that can be automated or streamlined. Otherwise, you waste someone else's time instead of your own, which now wastes your hard-earned cash. <br/>
+_**-- Tim Ferriss**_ <br/>
+
+##
