@@ -1,5 +1,7 @@
 # Dump Structure Methods
 
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_CLASS_HEAD_01.png)
+
 ## [CA] Dump Records
 
 ## [CB] Dump Groups
