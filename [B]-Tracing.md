@@ -59,6 +59,8 @@ This captured image shows the ending termination of the program execution. This 
 
 The global count at termination must match the global count at initiation. Too much or too little means you have something mismatched, and an investigation is necessary.
 
+Looking at both screen captures shows that in the initiation sequence the program starts at **[L000]** and the termination sequence ends at **[L000]**. 
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_05.png)
 ##
 
