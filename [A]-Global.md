@@ -45,3 +45,8 @@
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+I like hard things because... they take a long time. If it takes a long time to do, people who are less committed won't do it. Only a resilient and dedicated person will go after it. <br/>
+**_-- Jensen Huang (Nvidia CEO)_** <br/>
+
+##
