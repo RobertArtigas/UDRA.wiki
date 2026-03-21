@@ -18,12 +18,12 @@
 Being able to ask for help is a display of
 strength and confidence. It shows an
 understanding of your abilities and an
-awareness of what's happenning around you.
+awareness of what's happening around you.
 People who refuse to ask for help, who
 believe they can handle everything on their
-own, are deceiving themselves and doing a 
+own, are deceiving themselves and doing a
 disservice to those around them. <br/>
-_**Unreasonable Hospitality -- Will Guidara**_ <br/>
+_**Unreasonable Hospitality—Will Guidara**_ <br/>
 
 ##
 
