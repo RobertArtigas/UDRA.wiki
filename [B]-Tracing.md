@@ -46,7 +46,7 @@ Not at the thread level, at the global level. When you call an enter, the count 
 
 This is an overall count that allows you to keep some sanity as to what you are doing and lets you know when you are in a never-ending recursive loop or you have forgotten to put a matching exists to an entry. It does not prevent errors, but it should make them easier to see when you make them. <br/>
 
-** - - ** is a visual indicator of the nesting level number. 
+ ** - - ** is a visual indicator of the nesting level number. 
 
 Somewhat visually useful so you can see how deep you are nested into procedures or routines from the global perspective. The obvious comment will be this counter is not at the thread level. I am aware of that, and that is a thread debug class that is in testing with no estimated time of release anywhere in the near future. 
 
