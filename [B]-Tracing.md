@@ -39,13 +39,17 @@ You should be able to see how the color filters help to track what is going on w
 There is a lot to understand here, so we will take this a piece at a time.
 
 **[T01][L002] - - :ENTER <text here>** <br/>
+**[T01]** is the thread number. <br/>
+**[L002]** is the global-level nested count number. Not at the thread level, at the global level. When you call an enter, the count increases by one. When you call an exits the count decreases by one. It is an overall count that allow you keep some sanity as to what you are doing and lets you know when you are in a never-ending recursive loop or you have forgotten to put a matching exists to an entry. It does not prevent errors, but it should make them easier to see when you make them. <br/>
+** - - ** is a visual indicator of the nesting level number. Somewhat visually useful so you can see how deep you are nested into procedures or routines from the global perspective. The obvious comment will be this counter is not at the thread level. I am aware of that, and that is a thread debug class that is in testing with no estimated time of release anywhere in the near future. 
 
-[T01] is the thread number. <br/>
-[L002] is the global-level nested number. Not at the thread level, at the global level. You call an enter, the count increases by one. You call an exits the count decreases by one. It is an overal count that 
-
+The rest of this captured image shows the starting sequence of the program execution with a number of the different coloring features being shown. A little reading of the source code and experimentation will take you a long way.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_04.png)
 ##
+
+This captured image shows the ending termination of the program execution. This shows the symmetry of what comes up must come down. The global count at termination must match the global count at initiation. Too much or too litte means you have something mistmached and investigation is necessary.
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_05.png)
 ##
 
