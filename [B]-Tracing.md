@@ -16,6 +16,9 @@ You will also find the entrydo/exitdo for routines.
 This particular style of building debug is for hand coders. 
 
 ##
+
+This is one of the better ways to hand-code the entry and exit for a template-generated procedure. You wrap it around the RUN method and however the procedure exits the exit gets trapped and reported to DebugView++
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_01.png)
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_02.png)
