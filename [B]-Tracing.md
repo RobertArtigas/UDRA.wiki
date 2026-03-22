@@ -40,7 +40,7 @@ This captured image shows the beginning startup sequence of the program executio
 
 There is a lot to understand here, so we will take this a piece at a time.
 
-**[T01][L002] - - :ENTER <text here>** <br/>
+**[T01][L002] - - :ENTER {text here}** <br/>
 **[T01]** is the thread number. <br/>
 **[L002]** is the global-level nested count number. 
 
