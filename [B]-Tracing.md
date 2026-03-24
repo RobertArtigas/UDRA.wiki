@@ -83,7 +83,9 @@ If you have any %ProcedureTemplate that are from a third-party vendor, you will 
 
 Looking at the template below, you will see two checkboxes: 1) Generate Trace Code and 2) Generate Trace Code Run. 
 
-The 1) Generate Trace Code is there for backward compatibility with previous releases and makes older applications that have not been changed work as they have previously worked before. 
+The 1) Generate Trace Code is there for backward compatibility with previous releases and makes older applications that have not been changed work as they have previously worked before. This specific version puts the ENTER code for the specific procedure at #EMBED(0005) and the EXITS code at #EMBED(9995). These are specific, and there are constraints associated with exiting out of the procedures early.
+
+The 2) Generate Trace Code Run is a bit better since the ENTER and EXITS wrap around the procedure RUN method, allowing a better exit strategy since when an error condition causes a RETURN or EXIT in a different place than #EMBED(9995), the debug message will show since that message is still triggered. The only exception to this rule is the SOURCE type of procedure since it does not use the RUN method to activate.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_02.png)
 ##
