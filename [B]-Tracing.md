@@ -66,6 +66,13 @@ Looking at both screen captures shows that in the initiation sequence the progra
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_05.png)
 ##
 
+# UDRA [BC] Trace All Template
+
+##
+
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_01.png)
+
+
 
 ##
 
