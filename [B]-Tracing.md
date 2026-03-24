@@ -68,6 +68,8 @@ Looking at both screen captures shows that in the initiation sequence the progra
 
 # UDRA [BC] Trace All Template
 
+While the above section sample debug is based on hand-coded debug statements. The section below is based in template-generated debug statements.
+
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_01.png)
 ##
