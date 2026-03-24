@@ -103,10 +103,20 @@ __Notice the checkboxes for the options. Only the first one can be checked on or
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_05.png)
 ##
+
+Here is the first screen when we go into the application. You see when you ENTER and EXITS each procedure.
+You can see the travel into Frame, travel thru splash, and the travek into Browse, Form, and Select.
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_06.png)
 ##
+
+Here is the screen after you have ENTER and EXITS the Browse, Form, and Select and you are sitting on the Frame before you exit.
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_07.png)
 ##
+
+We have exited the frame application. What is left if the trace ENTER and EXITS of all the procedures.
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_08.png)
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_09.png)
