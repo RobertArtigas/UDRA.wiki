@@ -92,6 +92,10 @@ So with the RUN method selection, the #EMBED(**0005**) and #EMBED(**9995**) are 
 The only exception to this rule is the SOURCE type of procedure since it does not use the RUN method to activate. It still goes through the numbered #EMBED points of **0005** and **9995**. You will need to be aware of the %ProcedureTemplate SOURCE type.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_02.png)
+
+__Notice the checkboxes for the options. Only the first one can be checked on or off. If the first one is on, the second is off. If the first one is off, the second one is on. Only one can be on at any one time. It is a toggle with two checkboxes.__
+
+
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_03.png)
 ##
