@@ -78,6 +78,9 @@ and 'SPLASH'.
 If you have any %ProcedureTemplate that are from a third-party vendor, you will have to make the modifications to the templates to include your specific vendors. 
 
 ##
+
+Looking at the template below, you will see 
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_01.png)
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_02.png)
