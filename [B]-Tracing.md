@@ -78,13 +78,13 @@ and SPLASH.
 If you have any %ProcedureTemplate that are from a third-party vendor, you will have to make the modifications to the templates to include your specific vendors. 
 
 ##
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_01.png)
+##
 
 Looking at the template below, you will see two checkboxes: 1) Generate Trace Code and 2) Generate Trace Code Run. 
 
 The 1) Generate Trace Code is there for backward compatibility with previous releases and makes older applications that have not been changed work as they have previously worked before. 
 
-![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_01.png)
-##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_02.png)
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_03.png)
