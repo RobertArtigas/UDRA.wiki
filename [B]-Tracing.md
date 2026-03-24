@@ -72,14 +72,16 @@ While the above section sample debug is based on hand-coded debug statements. Th
 
 You can see the GLOBAL template adding the basic infrastructure to the application and the extension template added to trace through the individual procedures. 
 
-The procedures traced are the Clarion standard %ProcedureTemplate for 'TODO', 'SOURCE', 'WINDOW', 'FRAME', 'PROCESS', 'REPORT', 
-and 'SPLASH'. 
+The procedures traced are the Clarion standard %ProcedureTemplate for TODO, SOURCE, WINDOW, FRAME, PROCESS, REPORT, 
+and SPLASH. 
 
 If you have any %ProcedureTemplate that are from a third-party vendor, you will have to make the modifications to the templates to include your specific vendors. 
 
 ##
 
-Looking at the template below, you will see 
+Looking at the template below, you will see two checkboxes: 1) Generate Trace Code and 2) Generate Trace Code Run. 
+
+The 1) Generate Trace Code is there for backward compatibility with previous releases and makes older applications that have not been changed work as they have previously worked before. 
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_01.png)
 ##
