@@ -68,7 +68,14 @@ Looking at both screen captures shows that in the initiation sequence the progra
 
 # UDRA [BC] Trace All Template
 
-While the above section sample debug is based on hand-coded debug statements. The section below is based in template-generated debug statements.
+While the above section sample debug is based on hand-coded debug statements. The section below is based on template-generated debug statements.
+
+You can see the GLOBAL template adding the basic infrastructure to the application and the extension template added to trace through the individual procedures. 
+
+The procedures traced are the Clarion standard %ProcedureTemplate for 'TODO', 'SOURCE', 'WINDOW', 'FRAME', 'PROCESS', 'REPORT', 
+and 'SPLASH'. 
+
+If you have any %ProcedureTemplate that are from a third-party vendor, you will have to make the modifications to the templates to include your specific vendors. 
 
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_01.png)
