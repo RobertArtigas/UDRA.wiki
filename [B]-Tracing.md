@@ -93,7 +93,7 @@ The only exception to this rule is the SOURCE type of procedure since it does no
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_02.png)
 
-_Notice the checkboxes for the options. Only the first one can be checked on or off. If the first one is on, the second is off. If the first one is off, the second one is on. Only one can be on at any one time. It is a toggle with two checkboxes._
+_**Notice the checkboxes for the options. Only the first one can be checked on or off. If the first one is on, the second is off. If the first one is off, the second one is on. Only one can be on at any one time. It is a toggle with two checkboxes.**_
 
 
 ##
@@ -119,8 +119,14 @@ We have exited the frame application. What is left if the trace ENTER and EXITS 
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_08.png)
 ##
+
+The screen below shows the display local procedures option. When you enter a procedure it displays the templates
+that procedure is using. This allows validation of what is needed or not needed.
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_09.png)
 ##
+
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_10.png)
 ##
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_11.png)
