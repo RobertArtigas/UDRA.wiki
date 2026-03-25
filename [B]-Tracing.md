@@ -105,7 +105,7 @@ _**Notice the checkboxes for the options. Only the first one can be checked on o
 ##
 
 Here is the first screen when we go into the application. You see when you ENTER and EXITS each procedure.
-You can see the travel into Frame, travel thru splash, and the travek into Browse, Form, and Select.
+You can see the travel into Frame, travel through Splash, and the travel into Browse, Form, and Select.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_06.png)
 ##
@@ -126,6 +126,9 @@ that procedure is using. This allows validation of what is needed or not needed.
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_09.png)
 ##
 
+Here is the first screen when we go into the application. You see when you ENTER and EXITS each procedure.
+You can see the travel into Frame, travel through Splash, and the travel into Browse, Form, and Select.
+This is the same as before; however, additionally, you see the additional templates being used.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_10.png)
 ##
