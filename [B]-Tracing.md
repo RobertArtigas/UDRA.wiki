@@ -135,7 +135,7 @@ This is the same as before; however, additionally, you see the additional templa
 
 We have exited the application completely. 
 What is left in the debug view is the trace ENTER and EXITS of all the procedures.
-The local template lists on ENTER for each application.
+The local template lists show on ENTER for each procedure.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_11.png)
 ##
