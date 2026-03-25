@@ -93,7 +93,7 @@ The only exception to this rule is the SOURCE type of procedure since it does no
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_02.png)
 
-__Notice the checkboxes for the options. Only the first one can be checked on or off. If the first one is on, the second is off. If the first one is off, the second one is on. Only one can be on at any one time. It is a toggle with two checkboxes.__
+_Notice the checkboxes for the options. Only the first one can be checked on or off. If the first one is on, the second is off. If the first one is off, the second one is on. Only one can be on at any one time. It is a toggle with two checkboxes._
 
 
 ##
