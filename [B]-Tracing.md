@@ -115,7 +115,7 @@ Here is the screen after you have ENTER and EXITS the Browse, Form, and Select a
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_07.png)
 ##
 
-We have exited the frame application. What is left if the trace ENTER and EXITS of all the procedures.
+We have exited the Frame application. What is left in the debug view is the trace ENTER and EXITS of all the procedures.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_08.png)
 ##
@@ -132,6 +132,11 @@ This is the same as before; however, additionally, you see the additional templa
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_10.png)
 ##
+
+We have exited the application completely. 
+What is left in the debug view is the trace ENTER and EXITS of all the procedures.
+The local template lists on ENTER for each application.
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_ALL_11.png)
 ##
 
