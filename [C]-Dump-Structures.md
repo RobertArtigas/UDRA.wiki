@@ -4,9 +4,16 @@
 
 ## [CA] Dump Records
 
+Below are examples of the DumpRecord(...) and the DumpRecordWindow(...) method calls. 
+
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_RECORD_WINDOW_00.png)
 
-##
+###
+
+The DumpRecord(...) shows up in the DebugView++ debug list, showing the name of the file and the fields for the record.
+
+The DumpRecordWindow(...) pops up a window showing the record and the fields for that record.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_RECORD_WINDOW_01.png)
 
@@ -16,7 +23,7 @@
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_QUEUE_WINDOW_00.png)
 
-##
+###
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_QUEUE_WINDOW_01.png)
 
