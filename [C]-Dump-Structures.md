@@ -4,9 +4,22 @@
 
 ## [CA] Dump Records
 
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_RECORD_WINDOW_00.png)
+
+##
+
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_RECORD_WINDOW_01.png)
+
 ## [CB] Dump Groups
 
 ## [CC] Dump Queues
+
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_QUEUE_WINDOW_00.png)
+
+##
+
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_QUEUE_WINDOW_01.png)
+
 
 ##
 
