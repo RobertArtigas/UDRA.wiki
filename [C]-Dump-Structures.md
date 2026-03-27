@@ -21,9 +21,13 @@ The DumpRecordWindow(...) pops up a window showing the record and the fields for
 
 ## [CC] Dump Queues
 
+Below is an example of the DumpQueueWindow(...) method call. 
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_QUEUE_WINDOW_00.png)
 
 ###
+
+The DumpQueueWindow(...) pops up a window showing the records in the queue and the fields for those queue records.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_QUEUE_WINDOW_01.png)
 
