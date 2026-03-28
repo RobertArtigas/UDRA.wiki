@@ -31,6 +31,15 @@ The DumpGroupWindow(...) pops up a window showing the record and the fields for 
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_01.png)
 
+###
+
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_04.png)
+
+###
+
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_05.png)
+
+
 ## [CC] Dump Queues
 
 Below is an example of the DumpQueueWindow(...) method call. 
@@ -42,6 +51,16 @@ Below is an example of the DumpQueueWindow(...) method call.
 The DumpQueueWindow(...) pops up a window showing the records in the queue and the fields for those queue records.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_QUEUE_WINDOW_01.png)
+
+###
+
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_06.png)
+
+###
+
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_07.png)
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_08.png)
+
 
 
 ##
