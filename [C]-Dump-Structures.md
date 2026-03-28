@@ -27,15 +27,22 @@ Below are examples of the DumpGroup(...) and the DumpGroupWindow(...) method cal
 
 The DumpGroup(...) shows up in the DebugView++ debug list, showing the name of the file and the fields for the group.
 
-The DumpGroupWindow(...) pops up a window showing the record and the fields for that record.
+The DumpGroupWindow(...) pops up a window showing the group and the fields for that group structure.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_01.png)
 
-###
+##
+
+Below are examples of the DumpGroup(...) and the DumpGroupWindow(...) method calls for another application. 
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_04.png)
 
 ###
+
+The DumpGroup(...) shows up in the DebugView++ debug list, showing the name of the file and the fields for the group.
+
+The DumpGroupWindow(...) pops up a window showing the group and the fields for that group structure.
+
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_05.png)
 
@@ -52,16 +59,20 @@ The DumpQueueWindow(...) pops up a window showing the records in the queue and t
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_QUEUE_WINDOW_01.png)
 
-###
+##
+
+Below is an example of the DumpQueueWindow(...) method call for another application. 
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_06.png)
 
 ###
 
+The DumpQueueWindow(...) pops up a window showing the records in the queue and the fields for those queue records.
+
+Note that the window tells you which other fields are references to other structures.
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_07.png)
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_08.png)
-
-
 
 ##
 
