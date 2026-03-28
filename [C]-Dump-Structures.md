@@ -19,6 +19,13 @@ The DumpRecordWindow(...) pops up a window showing the record and the fields for
 
 ## [CB] Dump Groups
 
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_00.png)
+
+###
+
+![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_01.png)
+
+
 ## [CC] Dump Queues
 
 Below is an example of the DumpQueueWindow(...) method call. 
