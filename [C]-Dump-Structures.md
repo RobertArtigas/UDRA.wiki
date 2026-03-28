@@ -72,6 +72,10 @@ The DumpQueueWindow(...) pops up a window showing the records in the queue and t
 Note that the window tells you which other fields are references to other structures.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_07.png)
+
+###
+
+
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_DUMP_GROUP_WINDOW_08.png)
 
 ##
