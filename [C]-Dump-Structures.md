@@ -1,4 +1,9 @@
 # Dump Structure Methods
+There might be something that you will miss if you are not looking at this documentation closely.
+
+The structures that get displayed for a pointer to a record, group, or queue show their field name, **field type**, and field value.
+
+The **field type** is actually most useful. When tracing compiled structures it lets you verify that the fields have the correct type of value. 
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_CLASS_HEAD_01.png)
 
