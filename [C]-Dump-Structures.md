@@ -106,5 +106,12 @@ _**Unreasonable Hospitality—Will Guidara**_ <br/>
 
 ##
 
-
+If you don't trust the people, they will become untrustworthy. <br/> 
+**- Lao Tzu** <br/>
+ 
 ##
+
+If your sales funnel is not working, then something you believe about your customers isn't true. 
+If your sales funnel is not working, break it into pieces and make the pieces work. <br/>
+**- Perry Marshall** <br/>
+
