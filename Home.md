@@ -25,8 +25,8 @@ replacement for folks that need the additional features
 and have to use an older version of **U**ltimate **D**ebug (**UD**).
 
 
-* [Global Debug template](https://github.com/RobertArtigas/UDRA/wiki/%5BA%5D-Global)
-* [Procedure/Routine Nesting Level]()
+* [Global Debug template](https://github.com/RobertArtigas/UDRA/wiki/%5BA%5D-Global)—Setting up templates
+* [Procedure/Routine Nesting Level](https://github.com/RobertArtigas/UDRA/wiki/%5BB%5D-Tracing) - Coloring and Tracing Levels
 * [Dump Structure Methods]()
 *
 
