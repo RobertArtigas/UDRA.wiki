@@ -25,7 +25,7 @@ replacement for folks that need the additional features
 and have to use an older version of **U**ltimate **D**ebug (**UD**).
 
 
-* [Global Debug template]()
+* [Global Debug template](https://github.com/RobertArtigas/UDRA/wiki/%5BA%5D-Global)
 * [Procedure/Routine Nesting Level]()
 * [Dump Structure Methods]()
 *
