@@ -73,7 +73,7 @@ They see you're more than collateral <br/>
  <br/>
 I see you're left behind <br/>
 Yeah, off to the side like your fate is sealed, yeah <br/>
-No life's to small to save <br/>
+No life's too small to save <br/>
 No soul out here's too weak to shield, and <br/>
  <br/>
 No, we're not heroes <br/>
