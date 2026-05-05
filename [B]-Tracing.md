@@ -59,7 +59,9 @@ The rest of this captured image shows the starting sequence of the program execu
 
 This captured image shows the ending termination of the program execution. This shows the symmetry of what comes up must come down. 
 
-The global count at termination must match the global count at initiation. Too much or too little means you have something mismatched, and an investigation is necessary.
+The global count at termination must match the global count at initiation. Too much or too little means you have something mismatched, and an investigation is necessary. 
+
+The most common error is having a RETURN before the EXITS in a SOURCE procedure. This can be especially true if you added the generate template debug tracing after the routines had already been created. As the enters and exits get generated at specific numerical embed points.
 
 Looking at both screen captures shows that in the initiation sequence the program starts at **[L000]** and the termination sequence ends at **[L000]**. 
 
