@@ -17,7 +17,7 @@ This particular style of building debug is for hand coders.
 
 ##
 
-This is one of the better ways to hand-code the enter and exits methods for a template-generated procedure. You wrap it around the RUN method, and however the procedure exits, the exit gets trapped and reported to DebugView++. The entry and exits methods produce the DebugView++ output with the correct string literals that can be color-coded.
+This is one of the better ways to hand-code the enter and exits methods for a template-generated procedure. You wrap it around the RUN method, and however the procedure exits, the exit gets trapped and reported to DebugView++. The enter and exits methods produce the DebugView++ output with the correct string literals that can be color-coded.
 
 Please note there are compile-time flags that turn on or off the specific enter and exits methods. This allows you to concentrate your tracing methods. 
 
@@ -50,18 +50,20 @@ This is an overall count that allows you to keep some sanity as to what you are 
 
 **" - - "** is a visual indicator of the nesting level number. 
 
-Somewhat visually useful so you can see how deep you are nested into procedures or routines from the global perspective. The obvious comment will be this counter is not at the thread level. I am aware of that, and that is a thread debug class that is in testing with no estimated time of release anywhere in the near future. 
+Somewhat visually useful so you can see how deep you are nested into procedures or routines from the global perspective. 
+
+The obvious comment will be that this counter is not at the thread level. I am aware of that, and that is a thread debug class that is in testing with no estimated time of release anywhere in the near future. 
 
 The rest of this captured image shows the starting sequence of the program execution with a number of the different coloring features being shown. A little reading of the source code and experimentation will take you a long way.
 
 ![A](https://github.com/RobertArtigas/UDRA/blob/main/ImagesWiki/UDRA_TRACE_04.png)
 ##
 
-This captured image shows the ending termination of the program execution. This shows the symmetry of what comes up must come down. 
+This captured image shows the ending termination of the program's execution. This shows the symmetry of what comes up must come down. 
 
 The global count at termination must match the global count at initiation. Too much or too little means you have something mismatched, and an investigation is necessary. 
 
-The most common error is having a RETURN before the EXITS in a SOURCE procedure. This can be especially true if you added the generate template debug tracing after the routines had already been created. As the enters and exits get generated at specific numerical embed points.
+The most common error is having a RETURN before the EXITS in a SOURCE procedure. This can be especially true if you added the generate template debug tracing after the routines had already been created. As they enter and exit, get generated at specific numerical embed points.
 
 Looking at both screen captures shows that in the initiation sequence the program starts at **[L000]** and the termination sequence ends at **[L000]**. 
 
@@ -72,7 +74,7 @@ Looking at both screen captures shows that in the initiation sequence the progra
 
 While the above section sample debug is based on hand-coded debug statements. The section below is based on template-generated debug statements.
 
-You can see the GLOBAL template adding the basic infrastructure to the application and the extension template added to trace through the individual procedures. 
+You can see the GLOBAL template adding the basic infrastructure to the application, and the extension template was added to trace through the individual procedures. 
 
 The procedures traced are the Clarion standard %ProcedureTemplate for TODO, SOURCE, WINDOW, FRAME, PROCESS, REPORT, 
 and SPLASH. 
